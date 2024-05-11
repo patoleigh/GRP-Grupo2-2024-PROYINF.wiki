@@ -6,3 +6,4 @@ Los elementos trabajados son los siguientes:
 * [Actores relevantes y Diagrama de contexto](actores-relevantes-y-diagrama-de-contexto)
 * [Modelo de dominio](modelo-de-dominio)
 * [Diagramas de secuencia](diagramas-de-secuencia)
+* [MVC](MVC)
