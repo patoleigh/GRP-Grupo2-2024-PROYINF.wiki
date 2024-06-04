@@ -1,7 +1,7 @@
 # Actores Relevantes:
 
 * DICOM file: Esta es la carpeta donde se almacenan todos los datos de la imagen DICOM.
-* Imagen del Volumen: Esta es la imagen del volumen en la dirección ortogonal elegida por el usuario.
+* Médico: Es el especialista encargado de analizar el material.
 
 
 # Diagrama de contexto:
