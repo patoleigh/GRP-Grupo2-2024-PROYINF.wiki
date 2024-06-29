@@ -7,3 +7,4 @@ Los elementos trabajados son los siguientes:
 * [Modelo de dominio](modelo-de-dominio)
 * [Diagramas de secuencia](diagramas-de-secuencia)
 * [MVC](MVC)
+* [Resultados Finales](resultados-finales)
