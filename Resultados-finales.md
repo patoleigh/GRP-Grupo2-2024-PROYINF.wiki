@@ -4,4 +4,4 @@ Se lograron todas las historias de usuario documentadas, permitiendo que el prog
 
 # Objetivos logrados
 
-Como creemos que el proyecto fue exitoso debido a que se lograron todos los objetivos propuestos.
+Como grupo creemos que el proyecto fue exitoso debido a que se lograron todos los objetivos propuestos.
